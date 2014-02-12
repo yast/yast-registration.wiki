@@ -12,10 +12,38 @@ Also add `netsetup=dhcp` to automatically configure the network via DHCP (if you
 (Do not forget to add `insecure=1` if you use a non-official SUSE installation image, like from [Devel:YaST:Head](http://download.suse.de/ibs/Devel:/YaST:/Head/images/iso/)).
 
 
-Get the Latest Files from Git
------------------------------
+Get the Updated Files
+---------------------
 
-Now you need to copy the latest file from Git to the installation system.
+Now you need to copy the updated file to the installation system.
+
+### Update the Files Directly from GitHub
+
+```shell
+# replace "master" with requested branch name
+cd /tmp
+wget https://github.com/yast/yast-registration/archive/master.tar.gz
+tar xfzv master.tar.gz
+```
+
+Now replace the requested files:
+
+```
+mount -o bind yast-registration-master/src/clients/inst_scc.rb /usr/share/YaST2/clients/inst_scc.rb
+```
+If you need you can edit the replaced file:
+
+```
+vim /usr/share/YaST2/clients/inst_scc.rb
+```
+
+###Download from Local Git Checkout
+
+You can use `scp` to copy the files from your local Git checkout. Copy them to `/tmp` and use `mount -o bind` to override the original files as mentioned above.
 
 
+Get Updated Packages
+--------------------
+
+If have updated RPM packages than it is really simple to integrate them into the installer, simply use `dud=<url_rpm_package>` boot option. See ['dud' Linuxrc documentation](http://en.opensuse.org/SDB:Linuxrc#p_dud)
 
