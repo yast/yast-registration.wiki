@@ -37,6 +37,20 @@ If you need you can edit the replaced file:
 vim /usr/share/YaST2/clients/inst_scc.rb
 ```
 
+### Updating `rubygem-scc_api`
+
+The Yast registration module uses [rubygem-scc_api](https://github.com/yast/rubygem-scc_api) as the backend so you will very likely need also to update this package.
+
+The steps are similar:
+```
+wget https://github.com/yast/rubygem-scc_api/archive/master.tar.gz --output-document=rubygem-scc_api.tar.gz
+tar xfzv rubygem-scc_api.tar.gz
+mount -o bind rubygem-scc_api-master/lib /usr/lib64/ruby/gems/2.0.0/gems/scc_api-<version>/lib
+```
+
+(Keeping the old version directory is not a big problem, just for testing a fix in inst-sys it's Ok.)
+
+
 ###Download from Local Git Checkout
 
 You can use `scp` to copy the files from your local Git checkout. Copy them to `/tmp` and use `mount -o bind` to override the original files as mentioned above.
