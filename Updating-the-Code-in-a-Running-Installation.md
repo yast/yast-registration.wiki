@@ -22,8 +22,8 @@ Now you need to copy the updated file to the installation system.
 ```shell
 # replace "master" with requested branch name
 cd /tmp
-wget https://github.com/yast/yast-registration/archive/master.tar.gz
-tar xfzv master.tar.gz
+wget https://github.com/yast/yast-registration/archive/master.tar.gz --output-document=yast-registration.tar.gz
+tar xfzv yast-registration.tar.gz
 ```
 
 Now replace the requested files:
