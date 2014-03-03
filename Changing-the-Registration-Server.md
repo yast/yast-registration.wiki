@@ -9,7 +9,7 @@ The registration module evaluates the registration server in the following order
 
 ### Installation
 
-- Boot option (use `reg_server=<URL>` for setting the server to use)
+- Boot option (use `reg_url=<URL>` for setting the server to use)
 - AutoYast profile (obviously in AutoYast mode only)
 - SLP discovery (if network configured, not in AutoYast mode - needs user interaction), see [FATE#316384](https://fate.suse.com/316384)
 - ??? Product file ??? (see `product-url(register)` property in [SLES-12 product](https://build.suse.de/package/view_file/SUSE:SLE-12:GA/_product:SLES-release/SLES-release.spec?expand=1) - currently there is http://register.novell.com/ which is not relevant to product registration, it is needed at all??)
