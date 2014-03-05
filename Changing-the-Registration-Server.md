@@ -17,7 +17,7 @@ The registration module evaluates the registration server in the following order
 
 ### Installed system
 
-- SLP discovery (if the system is not registered yet), see [FATE#316384](https://fate.suse.com/316384)
+- SLP discovery if the system is not registered yet, see [FATE#316384](https://fate.suse.com/316384)
 - Read URL from a configuration file (running system should use the same server which was used during installation, the URL needs to be saved to a file for later use)
 - The configuration file may contain a flag indicating using a SLP discovery again to allow using a different server in re-registration (default off)
 - Fallback to the default URL (`https://scc.suse.com/connect`)
