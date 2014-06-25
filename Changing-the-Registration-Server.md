@@ -11,6 +11,7 @@ The registration module evaluates the registration server in the following order
 
 - Boot option (use `reg_url=<URL>` to configure the registration URL)
 - AutoYast profile (obviously in AutoYast mode only)
+- old configuration ( only in upgrade mode )
 - SLP discovery (if network configured, not in AutoYast mode - needs user interaction), see [FATE#316384](https://fate.suse.com/316384)
 - Fallback to the default URL (`https://scc.suse.com/connect`)
 
