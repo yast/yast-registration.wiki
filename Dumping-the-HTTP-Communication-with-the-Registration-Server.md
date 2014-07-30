@@ -9,11 +9,7 @@ If you need to exactly know what was sent to the server and what was received th
 
 ### At Running System
 
-Simply run the yast module with this command (as root):
-
-```sh
-SCCDEBUG=1 yast2 scc 2> scc_debug.log
-```
+- run the yast module with this command (as root): `SCCDEBUG=1 yast2 scc 2> scc_debug.log`
 
 ---
 ### Notes
