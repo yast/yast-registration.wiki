@@ -12,6 +12,6 @@ If you need to exactly know what was sent to the server and what was received th
 - run the yast module with this command (as root): `SCCDEBUG=1 yast2 scc 2> scc_debug.log`
 
 ---
-### Notes
+### ![Warning](https://raw.github.com/yast/yast-theme/master/openSUSE/icons/32x32/apps/msg_warning.png) Warning!
 
-![Warning](https://raw.github.com/yast/yast-theme/master/openSUSE/icons/32x32/apps/msg_warning.png)**Warning:** the dumped communication log contains sensitive data like registration keys or SCC login credentials (user name and password). Make sure you remove the sensitive data before passing the output to someone else (or at least use the *Private* flag when attaching the log at https://bugzilla.novell.com).
+The dumped communication log contains sensitive data like registration keys or SCC login credentials (user name and password). Make sure you remove the sensitive data before passing the output to someone else (or at least use the *Private* flag when attaching the log at https://bugzilla.novell.com).
