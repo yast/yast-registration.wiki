@@ -1,7 +1,9 @@
 Registration Server URL
 ------------------------
 
-The registration module evaluates the registration server in the following order (the first found will be used):
+There is *Local Registration Server* button displayed in interactive mode which allows to change the server from UI. Additionally it possible to specify the URL also by other means.
+
+The registration module evaluates the registration server URL in the following order (the first found will be used):
 
 ### Installation
 
@@ -18,7 +20,5 @@ The registration module evaluates the registration server in the following order
 - URL from `/etc/SUSEConnect` configuration file (running system should use the same server which was used during installation, the URL needs to be saved to a file for later use)
 - Fallback to the default URL (`https://scc.suse.com/connect`)
 
-
-In both cases there is *Local Registration Server* button displayed in interactive mode which allows to change the server from UI.
 
 *Note: only <b>one</b> registration server is supported, it is not possible to register different products (extensions, modules or add-ons) to different registration servers!*
