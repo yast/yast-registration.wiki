@@ -7,7 +7,7 @@ If you do not have a proxy server with authentication here is a quick step by st
 - Create a minimal `/etc/squid/squid.conf` file :
 
 ```
-# authorization config
+# authentication config
 auth_param basic program /usr/sbin/basic_ncsa_auth /etc/squid/squid.pass
 auth_param basic children 5 startup=5 idle=1
 auth_param basic realm Squid proxy-caching web server
