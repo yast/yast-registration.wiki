@@ -62,4 +62,5 @@ While Autoyast installation it is possible to start the registration UI. So the 
 
 #### Using Installed Network Environment
 In some cases it is important to use the network environment which is defined in autoinst.xml and which will be installed on the target system.
-So you can run the <networking> configuration now in installation stage1, just before registration. You need to set the boolean <networking> <setup_before_proposal config:type="boolean">true</setup_before_proposal> to activate stage1 network configuration.
+
+So you can run the `<networking>` configuration now in installation stage1, just before registration. You need to set the boolean `<networking>` `<setup_before_proposal config:type="boolean">true</setup_before_proposal>` to activate stage1 network configuration.
