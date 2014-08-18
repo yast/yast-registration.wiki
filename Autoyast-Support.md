@@ -43,3 +43,19 @@
       </addons>
   </suse_register>
 ```
+#### Semi Automatic workflow
+While Autoyast installation it is possible to start the registration UI. So the admin has the possibility to edit the registration key manually. For that case following entry (instead of <suse_register> entry) has to be add to autoinst.xml:
+
+```xml
+  <general>
+...
+..
+.
+   <semi-automatic config:type="list">
+      <semi-automatic_entry>scc</semi-automatic_entry>
+    </semi-automatic>
+.
+..
+...
+  </general>
+```
