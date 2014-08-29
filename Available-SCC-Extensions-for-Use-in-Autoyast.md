@@ -9,14 +9,14 @@ Only **sle-ha** and **sle-ha-geo** extensions require a registration key.
   <addon>
     <arch>x86_64</arch>
     <name>sle-ha</name>
-    <reg_code>YOUR_REG_KEY_HERE</reg_code>
+    <reg_code>YOUR_REG_CODE_HERE</reg_code>
     <release_type>nil</release_type>
     <version>12</version>
   </addon>
   <addon>
     <arch>x86_64</arch>
     <name>sle-ha-geo</name>
-    <reg_code>YOUR_REG_KEY_HERE</reg_code>
+    <reg_code>YOUR_REG_CODE_HERE</reg_code>
     <release_type>nil</release_type>
     <version>12</version>
   </addon>
@@ -44,7 +44,7 @@ Only **sle-ha** and **sle-ha-geo** extensions require a registration key.
   <addon>
     <arch>x86_64</arch>
     <name>sle-we</name>
-    <reg_code/>
+    <reg_code>YOUR_REG_CODE_HERE</reg_code>
     <release_type>nil</release_type>
     <version>12</version>
   </addon>
