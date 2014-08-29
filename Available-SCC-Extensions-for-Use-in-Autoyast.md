@@ -1,6 +1,6 @@
 Here are listed currently available extensions for SLES-12-x86_64 which can be used in Autoyast profile.
 
-<i>Note: The list is product and architecture dependent. SLED allows to use only **sle-sdk** and **sle-module-legacy** (TODO: verify), some SLES extensions are not available for all architectures. </i>
+<i>Note: The list is product and architecture dependent, e.g. only the **sle-sdk** extension is available for SLED and some SLES extensions are not available for all architectures.</i>
 
 Only **sle-ha** and **sle-ha-geo** extensions require a registration key.
 
