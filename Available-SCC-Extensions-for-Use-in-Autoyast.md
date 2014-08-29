@@ -2,7 +2,7 @@ Here are listed currently available extensions for SLES-12-x86_64 which can be u
 
 <i>Note: The list is product and architecture dependent, e.g. only the **sle-sdk** extension is available for SLED and some SLES extensions are not available for all architectures.</i>
 
-Only **sle-ha** and **sle-ha-geo** extensions require a registration key.
+Extensions **sle-we**, **sle-ha** and **sle-ha-geo** require a registration code.
 
 ```xml
 <addons config:type="list">
