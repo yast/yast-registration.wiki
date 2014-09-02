@@ -60,7 +60,7 @@
     <addons config:type="list">
       <addon>
         <!-- this is an internal product name (product identification),
-             see "zypper products" output or "Available SCC Extensions"
+             see "zypper products" output or the "Available SCC Extensions"
              wiki page -->
         <name>sle-sdk</name>
         <version>12</version>
