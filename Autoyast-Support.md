@@ -11,7 +11,7 @@
 
 #### Manually Editing an Autoyast Profile
 
-- Add the registration section to the XML file, example:
+- Add the registration section to the XML file, commented example:
 
 ```xml
 <suse_register>
@@ -88,6 +88,6 @@ While Autoyast installation it is possible to start the registration UI. So the 
 ```
 
 #### Using Installed Network Environment
-In some cases it is important to use the network environment which is defined in autoinst.xml and which will be installed on the target system.
+In some cases it is important to use the network environment which is defined in `autoinst.xml` and which will be installed on the target system.
 
-You can run the `<networking>` configuration in Autoyast installation stage1, just before registration. You need to set the boolean `<networking>` `<setup_before_proposal config:type="boolean">true</setup_before_proposal>` to activate stage1 network configuration.
+You can run the `<networking>` configuration in Autoyast installation stage1 just before registration. You need to set the boolean `<networking>` `<setup_before_proposal config:type="boolean">true</setup_before_proposal>` to activate stage1 network configuration.
