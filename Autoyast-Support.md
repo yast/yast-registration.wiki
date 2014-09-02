@@ -71,6 +71,8 @@
     </addons>
 </suse_register>
 ```
+The XML schema is defined in [registration.rnc](https://github.com/yast/yast-registration/blob/master/src/autoyast-rnc/registration.rnc) file.
+
 #### Semi Automatic Workflow
 While Autoyast installation it is possible to start the registration UI. So the admin has the possibility to edit the registration key manually. For that case following entry (instead of <suse_register> entry) has to be added to autoinst.xml:
 
