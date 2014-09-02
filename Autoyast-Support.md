@@ -26,11 +26,11 @@
          URL (not recommended, see below) -->
     <reg_server_cert>http://smt.example.com/smt.crt</reg_server_cert>
 
-    <!-- optional server SSL certificate fingerprint - the matching certificate
-         will be automatically imported when the SSL communication fails
-         because of verification error, the type can be either "SHA1" or
-         "SHA256", write the appropriate checksum value into the
-         "reg_server_cert_fingerprint" tag (this is more secure than
+    <!-- optional server SSL certificate fingerprint - the matching
+         certificate will be automatically imported when the SSL
+         communication fails because of verification error, the type can be
+         either "SHA1" or "SHA256", write the appropriate checksum value
+         into the "reg_server_cert_fingerprint" tag (this is more secure than
          using the "reg_server_cert" tag which does not check the authenticity
          of the downloaded SSL certificate at all) -->
     <reg_server_cert_fingerprint_type>SHA1</reg_server_cert_fingerprint_type>
