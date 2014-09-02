@@ -31,13 +31,13 @@
          communication fails because of verification error, the type can be
          either "SHA1" or "SHA256", write the appropriate checksum value
          into the "reg_server_cert_fingerprint" tag (this is more secure than
-         using the "reg_server_cert" tag which does not check the authenticity
-         of the downloaded SSL certificate at all) -->
+         using the "reg_server_cert" tag which does not check the
+         authenticity of the downloaded SSL certificate at all) -->
     <reg_server_cert_fingerprint_type>SHA1</reg_server_cert_fingerprint_type>
 
     <!-- fingerprint value, use hexadecimal notation, separate the pairs
-         by double colon (:), comparison is case insensitive (i.e. you can use
-         both [a-f] and [A-F] characters) -->
+         by double colon (:), comparison is case insensitive (i.e. you can
+         use both [a-f] and [A-F] characters in hexadecimal numbers) -->
     <reg_server_cert_fingerprint>01:AB...:EF</reg_server_cert_fingerprint>
 
     <!-- email matching the registration code -->
