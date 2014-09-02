@@ -15,17 +15,18 @@
 
 ```xml
 <suse_register>
-    <!-- if set to "false" all other options are ignored -->
+    <!-- if set to "false" all other options are ignored and the system
+         is not registered -->
     <do_registration config:type="boolean">true</do_registration>
 
     <!-- if you use SMT specify the server URL here -->
     <reg_server>https://smt.example.com</reg_server>
 
-    <!-- optionally download the SMT SSL certificate from the specified
+    <!-- optionally download the server SSL certificate from the specified
          URL (not recommended, see below) -->
     <reg_server_cert>http://smt.example.com/smt.crt</reg_server_cert>
 
-    <!-- optional server certificate fingerprint - the matching certificate
+    <!-- optional server SSL certificate fingerprint - the matching certificate
          will be automatically imported when the SSL communication fails
          because of verification error, the type can be either "SHA1" or
          "SHA256", write the appropriate checksum value into the
