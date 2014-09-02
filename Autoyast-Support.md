@@ -5,7 +5,7 @@
 - Start AutoYast module (Yast -> Miscellaneous -> Autoinstallation or `yast2 autoyast` from console)
 - Start the registration module (Support -> SUSE Customer Center Configuration)
 - Enter email address, registration code, select extensions,...
-- The available extensions can be downloaded (if the machine running Autoyast is registered). Or you can manually add the extension identifiers, see [the available extensions document](Available-SCC-Extensions-for-Use-in-Autoyast). 
+- The available extensions can be downloaded if the machine running Autoyast is registered, or you can manually add the extension identifiers, see [the available extensions document](Available-SCC-Extensions-for-Use-in-Autoyast). 
 - Finish the module
 - Save the created configuration to an XML file
 
