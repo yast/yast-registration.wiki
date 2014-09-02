@@ -15,29 +15,56 @@
 
 ```xml
 <suse_register>
+    <!-- if set to "false" all other options are ignored -->
     <do_registration config:type="boolean">true</do_registration>
+
     <!-- if you use SMT specify the server URL here -->
     <reg_server>https://smt.example.com</reg_server>
-    <!-- optionally download the SMT SSL certificate (not recommended, see below) -->
-    <reg_server_cert>http://smt.example.com/smt.crt</reg_server_cert>
-    <!-- optional server certificate fingerprint - the matching certificate
-         will be automatically imported (more secure than "reg_server_cert") -->
-    <reg_server_cert_fingerprint_type>SHA1</reg_server_cert_fingerprint_type>
-    <reg_server_cert_fingerprint>01:23:...:CD:EF</reg_server_cert_fingerprint>
 
+    <!-- optionally download the SMT SSL certificate from the specified
+         URL (not recommended, see below) -->
+    <reg_server_cert>http://smt.example.com/smt.crt</reg_server_cert>
+
+    <!-- optional server certificate fingerprint - the matching certificate
+         will be automatically imported when the SSL communication fails
+         because of verification error, the type can be either "SHA1" or
+         "SHA256", write the appropriate checksum value into the
+         "reg_server_cert_fingerprint" tag (this is more secure than
+         using the "reg_server_cert" tag which does not check the authenticity
+         of the downloaded SSL certificate at all) -->
+    <reg_server_cert_fingerprint_type>SHA1</reg_server_cert_fingerprint_type>
+
+    <!-- fingerprint value, use hexadecimal notation, separate the pairs
+         by double colon (:), comparison is case insensitive (i.e. you can use
+         both [a-f] and [A-F] characters) -->
+    <reg_server_cert_fingerprint>01:AB...:EF</reg_server_cert_fingerprint>
+
+    <!-- email matching the registration code -->
     <email>user@example.com</email>
+
+    <!-- registration code, might be empty when a SMT server is used -->
     <reg_code>my_secret_SLES_regcode</reg_code>
+
+    <!-- whether to install the updates from the Update channels -->
     <install_updates config:type="boolean">true</install_updates>
+
+    <!-- obtain the registration server URL from SLP discovery,
+         exactly **one** server is expected to be found, if there are
+         more servers found Yast cannot automatically choose one of them
+         and the installation fails (in that case use "reg_server"
+         tag and hardcode the required registration server URL) -->
     <slp_discovery config:type="boolean">false</slp_discovery>
 
-    <--! optionally register an extension or module -->
+    <!-- optionally register an extension or module -->
     <addons config:type="list">
       <addon>
+        <!-- this is an internal product name (product identification),
+             see "zypper products" output -->
         <name>sle-sdk</name>
         <version>12</version>
         <arch>x86_64</arch>
         <release_type>nil</release_type>
-        <--! a reg code is not needed for SDK -->
+        <!-- a reg code is not needed for SDK -->
         <reg_code/>
       </addon>
     </addons>
