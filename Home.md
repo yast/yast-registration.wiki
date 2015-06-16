@@ -9,7 +9,7 @@ Index
 - [Updating the Code in a Running Installation](Updating-the-Code-in-a-Running-Installation)
 - [Testing Registration with Authenticated Proxy](Testing-Registration-with-Authenticated-Proxy)
 
-## Autoyast (Autoinstallation)
+## AutoYaST (Autoinstallation)
 
 - [Generic Autoyast description](Autoyast-Support)
 - [Extensions Identifiers for SLE12](Available-SCC-Extensions-for-Use-in-Autoyast)
