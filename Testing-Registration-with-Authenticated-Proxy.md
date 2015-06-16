@@ -35,4 +35,4 @@ refresh_pattern .               0       20%     4320
 
 ## Verification
 
-The registration during installation should succeed, you can check `/var/log/squid/access.log` file on the proxy server to verify that the proxy was really used (you should see `scc.suse.com:443` and `nu.novell.com:443` access in the log).
+The registration during installation should succeed, you can check `/var/log/squid/access.log` file on the proxy server to verify that the proxy was really used (you should see `scc.suse.com:443` and `updates.suse.com:443` access in the log).
