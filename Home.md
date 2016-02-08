@@ -17,3 +17,4 @@ Index
 ## Miscellaneous
 
 - [Debugging: Dumping the HTTP Communication](Dumping-the-HTTP-Communication-with-the-Registration-Server)
+- [Loading Registration Codes From an USB Storage (Flash Drive HDD)](Loading-Registration-Codes-From-an-USB-Storage-(Flash-Drive-HDD))
