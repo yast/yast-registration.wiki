@@ -1,6 +1,6 @@
 # Registration Codes
 
-To make the registration easier you can store your registration codes on an USB storage like a flash drive. This makes the registration more convenient esp. if you need to register many systems or when testing the installation.
+To make the registration easier you can store your registration codes on an USB storage like a flash drive. YaST will automatically pre-fill the corresponding input fields. This makes the registration more convenient esp. if you need to register many systems or when testing the installation.
 
 ## Limitations
 
