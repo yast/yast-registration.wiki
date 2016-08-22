@@ -3,6 +3,8 @@ Registration Server URL
 
 There is *Local Registration Server* button displayed in interactive mode which allows to change the server from UI. Additionally it possible to specify the URL also by other means.
 
+*Note: only <b>one</b> registration server is supported, it is not possible to register different products (extensions, modules or add-ons) to different registration servers!*
+
 The registration module evaluates the registration server URL in the following order (the first found will be used):
 
 ### Installation
@@ -20,5 +22,7 @@ The registration module evaluates the registration server URL in the following o
 - URL from `/etc/SUSEConnect` configuration file (running system should use the same server which was used during installation, the URL needs to be saved to a file for later use)
 - Fallback to the default URL (`https://scc.suse.com/connect`)
 
+### SLP Discovery
 
-*Note: only <b>one</b> registration server is supported, it is not possible to register different products (extensions, modules or add-ons) to different registration servers!*
+The SLP discovery searches for the *registration.suse* service type. You can manually list the SLP services by running command `slptool findsrvs registration.suse`.
+
