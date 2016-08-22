@@ -26,3 +26,5 @@ The registration module evaluates the registration server URL in the following o
 
 The SLP discovery searches for the *registration.suse* service type. You can manually list the SLP services by running command `slptool findsrvs registration.suse`.
 
+Make sure the SLP is not blocked by firewall, open UDP source port 427 if the firewall is running.
+
