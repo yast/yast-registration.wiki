@@ -1,8 +1,20 @@
+
+* This line will be replaced with the ToC *
+{:toc}
+
+
 Here are listed currently available extensions for SLES-12-x86_64 which can be used in Autoyast profile.
 
-<i>Note: The list is product and architecture dependent, e.g. only the **sle-sdk** extension is available for SLED and some SLES extensions are not available for all architectures.</i>
+- The list of the addons is product and architecture dependent, some extensions might not be available for all architectures.
 
-Extensions **sle-we**, **sle-ha** and **sle-ha-geo** require a registration code.
+- The list of addons may change in the time, for example some new addons might be added or some addons might be upgraded to a newer version.
+
+- The list might not be complete, some specific subscriptions might have a different list of addons available.
+
+
+You can use the `SUSEConnect --list-extensions` command to list all available extensions for in registered system. The result contains a text like `Install with: SUSEConnect -p sle-sdk/12.1/x86_64`, the `-p` argument is the name/version/arch which can be used in the AutoYaST profile.
+
+## SLES-12
 
 ```xml
 <addons config:type="list">
@@ -63,4 +75,144 @@ Extensions **sle-we**, **sle-ha** and **sle-ha-geo** require a registration code
     <version>12</version>
   </addon>
 </addons>
+```
+
+## SLES-12-SP1
+
+```xml
+<addons config:type="list">
+  <addon>
+    <!-- SUSE Enterprise Storage -->
+    <name>ses</name>
+    <version>2.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Enterprise Storage -->
+    <name>ses</name>
+    <version>3</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise High Availability Extension -->
+    <name>sle-ha</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise High Availability GEO Extension -->
+    <name>sle-ha-geo</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Live Patching -->
+    <name>sle-live-patching</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Real Time Extension -->
+    <name>SUSE-Linux-Enterprise-RT</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Workstation Extension -->
+    <name>sle-we</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Manager Proxy -->
+    <name>SUSE-Manager-Proxy</name>
+    <version>3.0</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Manager Server -->
+    <name>SUSE-Manager-Server</name>
+    <version>3.0</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE OpenStack Cloud -->
+    <name>suse-openstack-cloud</name>
+    <version>6</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Package Hub -->
+    <name>PackageHub</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Software Development Kit -->
+    <name>sle-sdk</name>
+    <version>12.1</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Advanced Systems Management Module -->
+    <name>sle-module-adv-systems-management</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Certifications Module -->
+    <name>sle-module-certifications</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Containers Module -->
+    <name>sle-module-containers</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Legacy Module -->
+    <name>sle-module-legacy</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Public Cloud Module -->
+    <name>sle-module-public-cloud</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Toolchain Module -->
+    <name>sle-module-toolchain</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+ 
+  <addon>
+    <!-- Web and Scripting Module -->
+    <name>sle-module-web-scripting</name>
+    <version>12</version>
+    <arch>x86_64</arch>
+  </addon>
+</addons>
+
 ```
