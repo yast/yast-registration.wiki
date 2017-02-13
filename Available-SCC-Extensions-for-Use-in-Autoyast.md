@@ -1,4 +1,4 @@
-# The Available Extensions fo AutoYaST
+# The Available AutoYaST Extensions
 
 Here are listed the currently available extensions for SLES-12 which can be used
 in your Autoyast profile.
