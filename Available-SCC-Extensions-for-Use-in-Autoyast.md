@@ -1,9 +1,8 @@
+# The Available Extensions fo AutoYaST
 
-* This line will be replaced with the ToC *
-{:toc}
+Here are listed the currently available extensions for SLES-12 which can be used in your Autoyast profile.
 
-
-Here are listed currently available extensions for SLES-12-x86_64 which can be used in Autoyast profile.
+### Notes
 
 - The list of the addons is product and architecture dependent, some extensions might not be available for all architectures.
 
@@ -11,8 +10,9 @@ Here are listed currently available extensions for SLES-12-x86_64 which can be u
 
 - The list might not be complete, some specific subscriptions might have a different list of addons available.
 
+### How to Get the Addons for Your System
 
-You can use the `SUSEConnect --list-extensions` command to list all available extensions for in registered system. The result contains a text like `Install with: SUSEConnect -p sle-sdk/12.1/x86_64`, the `-p` argument is the name/version/arch which can be used in the AutoYaST profile.
+You can use the `SUSEConnect --list-extensions` command to list all available extensions in a registered system. The result contains a text like `Install with: SUSEConnect -p sle-sdk/12.1/x86_64`, the `-p` argument are the name/version/arch values which can be used in the AutoYaST profile.
 
 ## SLES-12
 
