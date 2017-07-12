@@ -422,7 +422,7 @@ name/version/arch values which can be used in the AutoYaST profile.
   <addon>
     <!-- HPC Module -->
     <name>sle-module-hpc</name>
-    <version>12.2</version>
+    <version>12</version>
     <arch>x86_64</arch>
   </addon>
 
