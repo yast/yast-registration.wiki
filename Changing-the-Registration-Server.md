@@ -28,3 +28,8 @@ The SLP discovery searches for the *registration.suse* service type. You can man
 
 Make sure the SLP communication is not blocked by firewall. Open UDP source port 427 if the firewall is running.
 
+#### :warning: Security Note :warning:
+
+The SLP protocol by design allows any machine on the local network to announce any service. The service may be running on another machine or even over the internet. For security reasons you should always check that the service used from the SLP discovery is legit.
+
+That means for the AutoYaST installations this option should be used only in a trusted network.
