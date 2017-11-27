@@ -600,6 +600,18 @@ name/version/arch values which can be used in the AutoYaST profile.
 
 ```xml
 <addons config:type="list">
+    <!-- SUSE Linux Enterprise High Availability Extension -->
+    <name>sle-ha</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+
+    <!-- SUSE Linux Enterprise Workstation Extension -->
+    <name>sle-we</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+
     <!-- Basesystem Module -->
     <name>sle-module-basesystem</name>
     <version>15</version>
@@ -610,19 +622,8 @@ name/version/arch values which can be used in the AutoYaST profile.
     <version>15</version>
     <arch>x86_64</arch>
 
-    <!-- Server Applications Module -->
-    <name>sle-module-server-applications</name>
-    <version>15</version>
-    <arch>x86_64</arch>
-
-    <!-- SUSE Linux Enterprise Workstation Extension -->
-    <name>sle-we</name>
-    <version>15</version>
-    <arch>x86_64</arch>
-    <reg_code>REG_CODE_REQUIRED</reg_code>
-
-    <!-- Public Cloud Module -->
-    <name>sle-module-public-cloud</name>
+    <!-- Development Tools Module -->
+    <name>sle-module-development-tools</name>
     <version>15</version>
     <arch>x86_64</arch>
 
@@ -631,15 +632,14 @@ name/version/arch values which can be used in the AutoYaST profile.
     <version>15</version>
     <arch>x86_64</arch>
 
-    <!-- Development Tools Module -->
-    <name>sle-module-development-tools</name>
+    <!-- Public Cloud Module -->
+    <name>sle-module-public-cloud</name>
     <version>15</version>
     <arch>x86_64</arch>
 
-    <!-- SUSE Linux Enterprise High Availability Extension -->
-    <name>sle-ha</name>
+    <!-- Server Applications Module -->
+    <name>sle-module-server-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
-    <reg_code>REG_CODE_REQUIRED</reg_code>
 </addons>
 ```
