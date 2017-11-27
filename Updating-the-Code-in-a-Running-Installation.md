@@ -51,7 +51,7 @@ mount -o bind connect-master/lib /usr/lib64/ruby/gems/<ruby_version>/gems/suse-c
 (Keeping the old version directory is not a big problem, just for testing a fix in inst-sys it is Ok.)
 
 
-###Download from Local Git Checkout
+### Download from Local Git Checkout
 
 You can use `scp` to copy the files from your local Git checkout. Copy them to `/tmp` and use `mount -o bind` to override the original files as mentioned above.
 
