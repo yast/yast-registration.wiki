@@ -14,4 +14,4 @@ If you need to exactly know what was sent to the server and what was received th
 ---
 ### :warning: Warning! :warning:
 
-*The dumped communication log contains sensitive data like registration keys or SCC login credentials (user name and password). Make sure you remove the sensitive data before passing the output to someone else (or at least use the <b>Private</b> flag when attaching the log at https://bugzilla.novell.com)!*
+*The dumped communication log contains sensitive data like registration keys or SCC login credentials (user name and password). Make sure you remove the sensitive data before passing the output to someone else (or at least use the <b>Private</b> flag when attaching the log at https://bugzilla.suse.com)!*
