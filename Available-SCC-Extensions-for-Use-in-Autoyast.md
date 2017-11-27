@@ -31,7 +31,7 @@ different list of addons available.
 
 ### How to Get the Addons for Your System
 
-You can use the `SUSEConnect --list-extensions` command (in SP1 and newer) to list
+You can use the `SUSEConnect --list-extensions` command (in SLE12-SP1 and newer) to list
 all available extensions in a registered system. The result contains a text like
 `Install with: SUSEConnect -p sle-sdk/12.1/x86_64`, the `-p` argument are the
 name/version/arch values which can be used in the AutoYaST profile.
