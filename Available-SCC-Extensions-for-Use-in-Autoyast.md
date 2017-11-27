@@ -1,13 +1,19 @@
 # The Available AutoYaST Extensions
 
-Here are listed the currently available extensions for SLES-12 which can be used
+Here are listed the currently available extensions for SLES which can be used
 in your Autoyast profile.
 
 ## The Base Products
 
+#### SUSE Linux Enterprise 12
+
 - [SLES-12](#sles-12)
 - [SLES-12-SP1](#sles-12-sp1)
 - [SLES-12-SP2](#sles-12-sp2)
+
+#### SUSE Linux Enterprise 15
+
+- [SLES-15 BETA :warning:](#sles-15)
 
 ### Important Notes
 
@@ -456,3 +462,54 @@ name/version/arch values which can be used in the AutoYaST profile.
 </addons>
 ```
 
+---
+
+## SLES-15
+
+:warning: Currently in BETA phase :warning: 
+
+```xml
+<addons config:type="list">
+    <!-- Basesystem Module -->
+    <name>sle-module-basesystem</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- Desktop Applications Module -->
+    <name>sle-module-desktop-applications</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- Server Applications Module -->
+    <name>sle-module-server-applications</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- SUSE Linux Enterprise Workstation Extension -->
+    <name>sle-we</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+
+    <!-- Public Cloud Module -->
+    <name>sle-module-public-cloud</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- Legacy Module -->
+    <name>sle-module-legacy</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- Development Tools Module -->
+    <name>sle-module-development-tools</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- SUSE Linux Enterprise High Availability Extension -->
+    <name>sle-ha</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+</addons>
+```
