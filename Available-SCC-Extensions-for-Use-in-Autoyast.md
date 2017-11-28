@@ -30,6 +30,16 @@ production systems and might contain bugs.
 - The list might not be complete, some specific subscriptions might have a
 different list of addons available.
 
+### Handling the Extension Dependencies
+
+In SLE12 AutoYaST registers only the extensions listed in the profile and registers them in the specified order. That means the order must reflect the extension dependencies, registering extensions in a wrong order will result in a registration failure.
+
+Since SLES 15 AutoYaST automatically reorders the extensions according to their dependencies during registration. That means the order of the extensions in the AutoYaST profile is not important.
+
+In SLE15 AutoYaST also automatically registers the dependent extensions even though they are missing in the profile. That means you are not required to fill the extensions list completely.
+
+However, if the dependent extension requires a registration key it must be specified in the profile (including the registration key) otherwise the registration would fail.
+
 ### How to Get the Addons for Your System
 
 You can use the `SUSEConnect --list-extensions` command (in SLE12-SP1 and newer) to list
