@@ -77,6 +77,7 @@ name/version/arch values which can be used in the AutoYaST profile.
 
   <addon>
     <!-- SUSE Linux Enterprise High Availability GEO Extension -->
+    <!-- Depends on: SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha-geo</name>
     <version>12</version>
     <arch>x86_64</arch>
@@ -203,6 +204,7 @@ name/version/arch values which can be used in the AutoYaST profile.
 
   <addon>
     <!-- SUSE Linux Enterprise High Availability GEO Extension -->
+    <!-- Depends on: SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha-geo</name>
     <version>12.1</version>
     <arch>x86_64</arch>
@@ -345,6 +347,7 @@ name/version/arch values which can be used in the AutoYaST profile.
 
   <addon>
     <!-- SUSE Linux Enterprise High Availability GEO Extension -->
+    <!-- Depends on: SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha-geo</name>
     <version>12.2</version>
     <arch>x86_64</arch>
@@ -490,6 +493,7 @@ name/version/arch values which can be used in the AutoYaST profile.
     <reg_code>REG_CODE_REQUIRED</reg_code>
 
     <!-- SUSE Linux Enterprise High Availability GEO Extension -->
+    <!-- Depends on: SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha-geo</name>
     <version>12.3</version>
     <arch>x86_64</arch>
@@ -611,12 +615,14 @@ name/version/arch values which can be used in the AutoYaST profile.
 ```xml
 <addons config:type="list">
     <!-- SUSE Linux Enterprise High Availability Extension -->
+    <!-- Depends on: Server Applications Module -->
     <name>sle-ha</name>
     <version>15</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
 
     <!-- SUSE Linux Enterprise Workstation Extension -->
+    <!-- Depends on: Desktop Applications Module -->
     <name>sle-we</name>
     <version>15</version>
     <arch>x86_64</arch>
@@ -628,28 +634,34 @@ name/version/arch values which can be used in the AutoYaST profile.
     <arch>x86_64</arch>
 
     <!-- Desktop Applications Module -->
+    <!-- Depends on: Basesystem Module -->
     <name>sle-module-desktop-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
 
     <!-- Development Tools Module -->
+    <!-- Depends on: Server Applications Module -->
     <name>sle-module-development-tools</name>
     <version>15</version>
     <arch>x86_64</arch>
 
     <!-- Legacy Module -->
+    <!-- Depends on: Server Applications Module -->
     <name>sle-module-legacy</name>
     <version>15</version>
     <arch>x86_64</arch>
 
     <!-- Public Cloud Module -->
+    <!-- Depends on: Server Applications Module -->
     <name>sle-module-public-cloud</name>
     <version>15</version>
     <arch>x86_64</arch>
 
     <!-- Server Applications Module -->
+    <!-- Depends on: Basesystem Module -->
     <name>sle-module-server-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
 </addons>
+
 ```
