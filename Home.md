@@ -12,7 +12,7 @@ Index
 ## AutoYaST (Autoinstallation)
 
 - [Generic Autoyast description](Autoyast-Support)
-- [Extensions Identifiers for SLE12](Available-SCC-Extensions-for-Use-in-Autoyast)
+- [Extensions Identifiers for SLES12 and SLES15](Available-SCC-Extensions-for-Use-in-Autoyast)
 
 ## Miscellaneous
 
