@@ -480,129 +480,173 @@ name/version/arch values which can be used in the AutoYaST profile.
 
 ```xml
 <addons config:type="list">
+  <addon>
     <!-- SUSE Enterprise Storage -->
     <name>ses</name>
     <version>5</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise High Availability GEO Extension -->
     <!-- Depends on: SUSE Linux Enterprise High Availability Extension -->
     <name>sle-ha-geo</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Live Patching -->
     <name>sle-live-patching</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Real Time -->
     <name>SUSE-Linux-Enterprise-RT</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Server BCL -->
     <name>SLES-BCL</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Workstation Extension -->
     <name>sle-we</name>
     <version>12.3</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Manager Proxy -->
     <name>SUSE-Manager-Proxy</name>
     <version>3.0</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Manager Proxy -->
     <name>SUSE-Manager-Proxy</name>
     <version>3.1</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Manager Server -->
     <name>SUSE-Manager-Server</name>
     <version>3.0</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Manager Server -->
     <name>SUSE-Manager-Server</name>
     <version>3.1</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Manager for Retail -->
     <name>suse-manager-retail</name>
     <version>3.1</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE OpenStack Cloud -->
     <name>suse-openstack-cloud</name>
     <version>8</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Software Development Kit -->
     <name>sle-sdk</name>
     <version>12.3</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- SUSE Package Hub -->
     <name>PackageHub</name>
     <version>12.3</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Advanced Systems Management Module -->
     <name>sle-module-adv-systems-management</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Containers Module -->
     <name>sle-module-containers</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- HPC Module -->
     <name>sle-module-hpc</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Legacy Module -->
     <name>sle-module-legacy</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Public Cloud Module -->
     <name>sle-module-public-cloud</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Toolchain Module -->
     <name>sle-module-toolchain</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Web and Scripting Module -->
     <name>sle-module-web-scripting</name>
     <version>12</version>
     <arch>x86_64</arch>
+  </addon>
 </addons>
 ```
 
@@ -614,54 +658,70 @@ name/version/arch values which can be used in the AutoYaST profile.
 
 ```xml
 <addons config:type="list">
+  <addon>
     <!-- SUSE Linux Enterprise High Availability Extension -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-ha</name>
     <version>15</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- SUSE Linux Enterprise Workstation Extension -->
     <!-- Depends on: Desktop Applications Module -->
     <name>sle-we</name>
     <version>15</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
 
+  <addon>
     <!-- Basesystem Module -->
     <name>sle-module-basesystem</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Desktop Applications Module -->
     <!-- Depends on: Basesystem Module -->
     <name>sle-module-desktop-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Development Tools Module -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-development-tools</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Legacy Module -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-legacy</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Public Cloud Module -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-public-cloud</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 
+  <addon>
     <!-- Server Applications Module -->
     <!-- Depends on: Basesystem Module -->
     <name>sle-module-server-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
+  </addon>
 </addons>
 
 ```
