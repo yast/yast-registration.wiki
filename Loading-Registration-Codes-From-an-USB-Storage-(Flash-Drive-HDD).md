@@ -63,3 +63,4 @@ regcodes.xml: (xml wins if both xml and txt are present)
 
 * FATE: https://fate.suse.com/316796
 * RPM: yast2-registration-3.1.169
+* PR: https://github.com/yast/yast-registration/pull/241
