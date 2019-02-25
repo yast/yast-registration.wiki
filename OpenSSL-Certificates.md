@@ -9,7 +9,7 @@ In that case YaST displays a popup that the SSL communication failed.
 
 ## Importing a Self-signed SSL Certificate
 
-YaST supports importing a self-signed certificate automatically.
+YaST supports importing a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate) automatically.
 
 > :warning: When importing a self-signed certificate you should verify that the certificate subject and the issuer is correct and that the certificate fingerprint matches the expected value. Importing unknown or not verified certificates is a big security risk!
 
