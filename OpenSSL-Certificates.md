@@ -21,4 +21,4 @@ Such certificates need to be imported manually, YaST cannot import custom certif
 
 ## Details
 
-The imported certificate is saved to `` file into the installed system. 
+The imported certificate is saved to `/etc/pki/trust/anchors/registration-server.pem` file into the installed system. 
