@@ -11,13 +11,32 @@ In that case YaST displays a popup that the SSL communication failed.
 
 YaST supports importing a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate) automatically.
 
+![registration_import_self_signed_certificate](https://user-images.githubusercontent.com/907998/53411867-044e6600-39c8-11e9-931b-a0ecc18ad85c.png)
+
+
 > :warning: When importing a self-signed certificate you should verify that the certificate subject and the issuer is correct and that the certificate fingerprint matches the expected value. Importing unknown or not verified certificates is a big security risk!
 
 You should obtain the fingerprint value via a secure channel, the connection to the registration server will be as secure as the way how you verified the certificate. Importing an insecure certificate does not make the connection secure.
 
 ## Importing a Certificate Signed by an Unknown Certificate Authority
 
-Such certificates need to be imported manually, YaST cannot import custom certificates automatically.
+Such certificates need to be imported manually, YaST cannot import custom certificates automatically. In that case you need to manually import the certificate into the system.
+
+### Installation
+
+- At the registration step switch to another console or press `Ctrl+Alt+Shift+X` combination in the graphical installation to start an `xterm` session (does not work in the text mode installation).
+- Save the certificate to the `/etc/pki/trust/anchors/registration-server.pem` file, you need to copy the certificate from disk, download it using `curl`, copy from an USB flash disk...
+- Then run the `/usr/lib/YaST2/bin/install_ssl_certificates` script
+- Switch back to the installer and continue with the registration step
+
+![sle15-sp1-certificate-failure-new](https://user-images.githubusercontent.com/907998/53412028-7a52cd00-39c8-11e9-85af-777300d4dddb.png)
+
+### Installed System
+
+- Save the certificate to the `/etc/pki/trust/anchors/registration-server.pem` file, you need to copy the certificate from disk, download it using `curl`, copy from an USB flash disk...
+- Then run the `update-ca-certificates` script
+- Run the registration module
+
 
 ## Details
 
