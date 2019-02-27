@@ -44,6 +44,17 @@ Such certificates need to be imported manually, YaST cannot import custom certif
 
 The imported certificate is saved to `/etc/pki/trust/anchors/registration-server.pem` file into the installed system.
 
+## The Internal SMT Servers
+
+At the internal SUSE network there are two SMT servers available: https://smt.suse.de and https://smt.suse.cz servers.
+
+#### Importing the certificate
+
+- At the registration step switch to a console or open an xterm session in graphical installation using the `Ctrl+Alt+Shift+X` combination.
+- Download the certificate: `curl http://ca.suse.de/certificates/ca/SUSE_Trust_Root.crt > /etc/pki/trust/anchors/registration-server.pem`
+- Update the certificate links: `/usr/lib/YaST2/bin/install_ssl_certificates`
+- Switch back to the installer and use the `https://smt.suse.de` or `https://smt.suse.cz` SMT server address. (Both use the same root certificate, it will work in both cases.)
+
 ## Debugging and Testing
 
 Some debugging and testing hints are in a [separate document](OpenSSL-Debugging-Hints).
