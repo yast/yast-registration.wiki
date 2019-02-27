@@ -11,11 +11,11 @@ This will connect to the server and display the SSL details, like the certificat
 
 Use the `-servername example.com` option if the server is a virtual host and uses several SSL certificates for the same IP, this will enable the [SNI](https://en.wikipedia.org/wiki/Server_Name_Indication) SSL feature.
 
-Use `-CAfile cert.pem` option with if you have a custom certificate, you can verify that the connection to the server works using the specific certicate.
+Use `-CAfile cert.pem` option with if you have a custom certificate, you can verify that the connection to the server works using the specific certificate.
 
 #### Dump the SSL Certificate from the Server
 
-The previous command also dumps the certificate (in PEM format), you can either manually extract it from the out put or you can use this sed commanf:
+The previous command also dumps the certificate (in PEM format), you can either manually extract it from the output or you can use this sed command:
 
 `echo | openssl s_client -connect example.com:443 2>&1 | sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' > cert.pem`
 
