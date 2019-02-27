@@ -59,7 +59,7 @@ If you want to verify the SSL connection to the server using a custom SSL certif
 
 `curl --cacert cert.pem https://example.com`
 
-#### Custom Certificates
+#### Custom Client Certificates
 
 - The custom SSL certificates should be stored in the `/etc/pki/trust/anchors` directory.
 - After adding a certificate there you need to call the `update-ca-certificates` command to create the correct symlinks to find it.
