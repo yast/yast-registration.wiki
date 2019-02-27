@@ -11,7 +11,7 @@ In that case YaST displays a popup that the SSL communication failed.
 
 YaST supports importing a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate) automatically.
 
-[sle15-sp1-certificate-failure-new-gui-self-signed](https://user-images.githubusercontent.com/907998/53490194-60ca8780-3a93-11e9-8610-ae5d63be8837.png)
+![sle15-sp1-certificate-failure-new-gui-self-signed](https://user-images.githubusercontent.com/907998/53490194-60ca8780-3a93-11e9-8610-ae5d63be8837.png)
 
 
 > :warning: When importing a self-signed certificate you should verify that the certificate subject and the issuer is correct and that the certificate fingerprint matches the expected value. Importing unknown or not verified certificates is a big security risk!
