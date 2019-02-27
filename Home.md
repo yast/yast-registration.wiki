@@ -16,7 +16,10 @@ Index
 
 ## Miscellaneous
 
-- [Debugging: Dumping the HTTP Communication](Dumping-the-HTTP-Communication-with-the-Registration-Server)
 - [Loading Registration Codes From an USB Storage (Flash Drive HDD)](Loading-Registration-Codes-From-an-USB-Storage-(Flash-Drive-HDD))
 - [Loading Registration Code From /etc/install.inf](Loading-Registration-Codes-From-the--etc-install.inf)
 - [OpenSSL Certificates](OpenSSL-Certificates)
+
+## Debugging
+
+- [Dumping the HTTP Communication](Dumping-the-HTTP-Communication-with-the-Registration-Server)
