@@ -7,7 +7,7 @@ Here is a short list of some OpenSSL debugging hints and examples.
 
 `echo | openssl s_client -connect example.com:443`
 
-This will connect to the server and display the SSL details, like the certificate details, certificate chain, verification result, etc.
+This will connect to the server and display the SSL details, like the certificate details, certificate chain, used encryption, verification result, etc.
 
 Use the `-servername example.com` option if the server is a virtual host and uses several SSL certificates for the same IP, this will use [SNI](https://en.wikipedia.org/wiki/Server_Name_Indication).
 
