@@ -57,5 +57,5 @@ Alternatively you can run a testing HTTPS server using the OpenSSL tools:
 
 If you want to verify the SSL connection to the server using a custom SSL certificate you might run this curl command:
 
-`curl --cacert cert.pem https://localhost:9000`
+`curl --cacert cert.pem https://example.com`
 
