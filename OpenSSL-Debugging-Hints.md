@@ -3,19 +3,21 @@
 
 Here is a short list of some OpenSSL debugging hints and examples.
 
-####
+#### Display SSL Details
 
 `echo | openssl s_client -connect example.com:443`
 
+This will connect to the server and display the SSL details, like the certificate details, certificate chain, verification result, etc.
+
+Use the `-servername example.com` option if the server is a virtual host and uses several SSL certificates for the same IP, this will use [SNI](https://en.wikipedia.org/wiki/Server_Name_Indication).
+
+Use `-CAfile cert.pem` option with if you have a custom certificate, you can verify that the connection to the server works using the specific certicate.
+
 #### Dump the SSL Certificate from the Server
 
-To dump the server certificate to a file:
+The previous command also dumps the certificate (in PEM format), you can either manually extract it from the out put or you can use this sed commanf:
 
 `echo | openssl s_client -connect example.com:443 2>&1 | sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' > cert.pem`
-
-
-Use `-CAfile cert.pem` option with a local certificate
-Use `-servername example.com` for SNI
 
 #### Display Certificate Details
 
@@ -29,7 +31,7 @@ This displays the certificate details in a human readable format.
 
 The OpenSSL tool will ask for some input data interactively, like the organization name, your location, etc. For testing purposes it does not matter what you enter, feel free to use any values.
 
-The only important value is the certificate subject, you *must* use the server host name otherwise the SSL verification will fail. You might even use `localhost` if you use the service only locally.
+The only important value is the certificate subject, you *must* use the server host name otherwise the SSL verification will fail. You might even use `localhost` if you use the service only locally via the https://localhost address.
 
 #### Start Ruby SSL Server
 
