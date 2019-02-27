@@ -9,7 +9,7 @@ Here is a short list of some OpenSSL debugging hints and examples.
 
 This will connect to the server and display the SSL details, like the certificate details, certificate chain, used encryption, verification result, etc.
 
-Use the `-servername example.com` option if the server is a virtual host and uses several SSL certificates for the same IP, this will use [SNI](https://en.wikipedia.org/wiki/Server_Name_Indication).
+Use the `-servername example.com` option if the server is a virtual host and uses several SSL certificates for the same IP, this will enable the [SNI](https://en.wikipedia.org/wiki/Server_Name_Indication) SSL feature.
 
 Use `-CAfile cert.pem` option with if you have a custom certificate, you can verify that the connection to the server works using the specific certicate.
 
@@ -26,6 +26,8 @@ The previous command also dumps the certificate (in PEM format), you can either 
 This displays the certificate details in a human readable format.
 
 #### Create a Self-signed Key
+
+To create a [self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate) use this command:
 
 `openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem -days 365 -nodes`
 
