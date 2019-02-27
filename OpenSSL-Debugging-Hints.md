@@ -17,7 +17,7 @@ Use `-CAfile cert.pem` option with if you have a custom certificate, you can ver
 
 #### Dump the Server SSL Certificate
 
-The previous command also dumps the certificate (in PEM format) in the output, you can either manually extract it from or you can use this sed command:
+The previous command also dumps the certificate (in PEM format) in the output, you can either manually extract it from the output or you can use this sed command:
 
 `echo | openssl s_client -connect example.com:443 | sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' > cert.pem`
 
