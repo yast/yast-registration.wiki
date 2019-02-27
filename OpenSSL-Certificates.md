@@ -52,8 +52,13 @@ At the internal SUSE network there are two SMT servers available: https://smt.su
 
 - At the registration step switch to a console or open an xterm session in graphical installation using the `Ctrl+Alt+Shift+X` combination.
 - Download the certificate: `curl http://ca.suse.de/certificates/ca/SUSE_Trust_Root.crt > /etc/pki/trust/anchors/registration_server.pem`
-- Update the certificate links: `/usr/lib/YaST2/bin/install_ssl_certificates`
-- Switch back to the installer and use the `https://smt.suse.de` or `https://smt.suse.cz` SMT server address. Both use the same root certificate referenced above, it will work in both cases.
+- Update the certificate links:
+  - SLE15-SP1 and newer: `/usr/lib/YaST2/bin/install_ssl_certificates`
+  - SLE15 and older:
+    - `trust extract --format=openssl-directory --filter=ca-anchors --overwrite /var/lib/YaST2/ca-certificates`
+    - `cp /var/lib/YaST2/ca-certificates/* /var/lib/ca-certificates/openssl`
+  - You might verify that the secure connection to the server works, `curl https://smt.suse.cz` or `curl https://smt.suse.cz` should display an HTML page (although with a permission error) and the exit status should be 0.
+- Switch back to the installer and use the `https://smt.suse.de` or the `https://smt.suse.cz` SMT server address for registration. Both use the same root certificate referenced above, it will work in both cases.
 
 ## Debugging and Testing
 
