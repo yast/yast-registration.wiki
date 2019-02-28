@@ -26,9 +26,13 @@ Such certificates need to be imported manually, YaST cannot import custom certif
 
 - At the registration step switch to another console or press `Ctrl+Alt+Shift+X` combination in the graphical installation to start an `xterm` session (does not work in the text mode installation).
 - Save the certificate to the `/etc/pki/trust/anchors/registration-server.pem` file, you need to copy the certificate from disk, download it using `curl`, copy from an USB flash disk...
-- Then run the `/usr/lib/YaST2/bin/install_ssl_certificates` script
-- You might verify that the connection to the server now works correctly using the `curl` command
-- Switch back to the installer and continue with the registration step
+- Update the certificate links:
+  - SLE15-SP1 and newer: `/usr/lib/YaST2/bin/install_ssl_certificates`
+  - SLE15 and older:
+    - `trust extract --format=openssl-directory --filter=ca-anchors --overwrite /var/lib/YaST2/ca-certificates`
+    - `cp /var/lib/YaST2/ca-certificates/* /var/lib/ca-certificates/openssl`
+- You might verify that the connection to the server now works correctly using the `curl https://<your_registration_server>` command.
+- Switch back to the installer and continue with the registration step.
 
 ![sle15-sp1-certificate-failure-new](https://user-images.githubusercontent.com/907998/53412028-7a52cd00-39c8-11e9-85af-777300d4dddb.png)
 
