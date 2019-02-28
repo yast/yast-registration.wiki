@@ -14,7 +14,7 @@ YaST supports importing a [self-signed certificate](https://en.wikipedia.org/wik
 ![sle15-sp1-certificate-failure-new-gui-self-signed](https://user-images.githubusercontent.com/907998/53490194-60ca8780-3a93-11e9-8610-ae5d63be8837.png)
 
 
-> :warning: When importing a self-signed certificate you should verify that the certificate subject and the issuer is correct and that the certificate fingerprint matches the expected value. Importing unknown or not verified certificates is a big security risk!
+> :warning: When importing a self-signed certificate you should verify that the certificate subject and the issuer is correct and that the certificate fingerprint matches the expected value. Importing unknown or not verified certificates is a big security risk! :warning:
 
 You should obtain the fingerprint value via a secure channel, the connection to the registration server will be as secure as the way how you verified the certificate. Importing an insecure certificate does not make the connection secure.
 
@@ -60,6 +60,13 @@ At the internal SUSE network there are two SMT servers available: https://smt.su
     - `cp /var/lib/YaST2/ca-certificates/* /var/lib/ca-certificates/openssl`
   - You might verify that the secure connection to the server works, `curl https://smt.suse.cz` or `curl https://smt.suse.cz` should display an HTML page (although with a permission error) and the exit status should be 0.
 - Switch back to the installer and use the `https://smt.suse.de` or the `https://smt.suse.cz` SMT server address for registration. Both use the same root certificate referenced above, it will work in both cases.
+
+## Disabling the SSL Verification
+
+Using boot options `pt.options=reg_ssl_verify reg_ssl_verify=0` you might disable the SSL verification for the registration server. That might be useful for testing or debugging purposes.
+
+> :warning: Disabling the SSL verification is a security risk! You should never disable the SSL verification in production systems or when connecting over insecure network! :warning:
+
 
 ## Debugging and Testing
 
