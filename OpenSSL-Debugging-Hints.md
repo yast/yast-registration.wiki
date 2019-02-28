@@ -3,6 +3,15 @@
 
 Here is a short list of some OpenSSL debugging hints and examples.
 
+#### Links
+
+Some useful generic documentation links to get familiar with SSL, keys and certificates:
+
+- [Public key infrastructure](https://en.wikipedia.org/wiki/Public_key_infrastructure) - the generic concept
+- [Certificate authority](https://en.wikipedia.org/wiki/Certificate_authority)
+- [Self-signed certificate](https://en.wikipedia.org/wiki/Self-signed_certificate)
+- [OpenSSL](https://en.wikipedia.org/wiki/OpenSSL)
+
 #### Display SSL Details
 
 To display the SSL details of the connection to https://example.com use this command:
