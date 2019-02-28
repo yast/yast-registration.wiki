@@ -48,6 +48,14 @@ The imported certificate is saved to `/etc/pki/trust/anchors/registration-server
 
 At the internal SUSE network there are two SMT servers available: https://smt.suse.de and https://smt.suse.cz servers.
 
+
+## Disabling the SSL Verification
+
+Using boot options `pt.options=reg_ssl_verify reg_ssl_verify=0` you might disable the SSL verification for the registration server. That might be useful for testing or debugging purposes.
+
+> :warning: Disabling the SSL verification is a security risk! You should never disable the SSL verification in production systems or when connecting over insecure network! :warning:
+
+
 #### Importing the certificate
 
 - At the registration step switch to a console or open an xterm session in graphical installation using the `Ctrl+Alt+Shift+X` combination.
@@ -60,13 +68,6 @@ At the internal SUSE network there are two SMT servers available: https://smt.su
     - `cp /var/lib/YaST2/ca-certificates/* /var/lib/ca-certificates/openssl`
   - You might verify that the secure connection to the server works, `curl https://smt.suse.cz` or `curl https://smt.suse.cz` should display an HTML page (although with a permission error) and the exit status should be 0.
 - Switch back to the installer and use the `https://smt.suse.de` or the `https://smt.suse.cz` SMT server address for registration. Both use the same root certificate referenced above, it will work in both cases.
-
-## Disabling the SSL Verification
-
-Using boot options `pt.options=reg_ssl_verify reg_ssl_verify=0` you might disable the SSL verification for the registration server. That might be useful for testing or debugging purposes.
-
-> :warning: Disabling the SSL verification is a security risk! You should never disable the SSL verification in production systems or when connecting over insecure network! :warning:
-
 
 ## Debugging and Testing
 
