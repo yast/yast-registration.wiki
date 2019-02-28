@@ -44,10 +44,6 @@ Such certificates need to be imported manually, YaST cannot import custom certif
 
 The imported certificate is saved to `/etc/pki/trust/anchors/registration-server.pem` file into the installed system.
 
-## The Internal SMT Servers
-
-At the internal SUSE network there are two SMT servers available: https://smt.suse.de and https://smt.suse.cz servers.
-
 
 ## Disabling the SSL Verification
 
@@ -55,6 +51,11 @@ Using boot options `pt.options=reg_ssl_verify reg_ssl_verify=0` you might disabl
 
 > :warning: Disabling the SSL verification is a security risk! You should never disable the SSL verification in production systems or when connecting over insecure network! :warning:
 
+
+
+## The Internal SMT Servers
+
+At the internal SUSE network there are two SMT servers available: https://smt.suse.de and https://smt.suse.cz servers.
 
 #### Importing the certificate
 
