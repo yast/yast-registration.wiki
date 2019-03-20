@@ -655,76 +655,88 @@ name/version/arch values which can be used in the AutoYaST profile.
 
 ## SLES-15
 
-:warning: Currently in BETA phase :warning: 
-
 ```xml
 <addons config:type="list">
-  <addon>
     <!-- SUSE Linux Enterprise High Availability Extension -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-ha</name>
     <version>15</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
-  </addon>
 
-  <addon>
     <!-- SUSE Linux Enterprise Workstation Extension -->
     <!-- Depends on: Desktop Applications Module -->
     <name>sle-we</name>
     <version>15</version>
     <arch>x86_64</arch>
     <reg_code>REG_CODE_REQUIRED</reg_code>
-  </addon>
 
-  <addon>
+    <!-- SUSE Package Hub -->
+    <!-- Depends on: Basesystem Module -->
+    <name>PackageHub</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
+    <!-- SUSE Linux Enterprise Live Patching -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-live-patching</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+
     <!-- Basesystem Module -->
     <name>sle-module-basesystem</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
 
-  <addon>
+    <!-- Containers Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-containers</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
     <!-- Desktop Applications Module -->
     <!-- Depends on: Basesystem Module -->
     <name>sle-module-desktop-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
 
-  <addon>
     <!-- Development Tools Module -->
-    <!-- Depends on: Server Applications Module -->
+    <!-- Depends on: Desktop Applications Module -->
     <name>sle-module-development-tools</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
 
-  <addon>
     <!-- Legacy Module -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-legacy</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
 
-  <addon>
     <!-- Public Cloud Module -->
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-public-cloud</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
 
-  <addon>
+    <!-- SUSE Cloud Application Platform Tools Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-cap-tools</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+
     <!-- Server Applications Module -->
     <!-- Depends on: Basesystem Module -->
     <name>sle-module-server-applications</name>
     <version>15</version>
     <arch>x86_64</arch>
-  </addon>
-</addons>
 
+    <!-- Web and Scripting Module -->
+    <!-- Depends on: Server Applications Module -->
+    <name>sle-module-web-scripting</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+</addons>
 ```
 
 ---
