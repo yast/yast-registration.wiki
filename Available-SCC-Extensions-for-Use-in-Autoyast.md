@@ -14,7 +14,7 @@ in your Autoyast profile.
 
 #### SUSE Linux Enterprise 15
 
-- [SLES-15 BETA :warning:](#sles-15)
+- [SLES-15](#sles-15)
 - [SLES-15-SP1 BETA :warning:](#sles-15-sp1)
 
 ### Important Notes
