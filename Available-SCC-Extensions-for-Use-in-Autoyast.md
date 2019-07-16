@@ -15,7 +15,7 @@ in your Autoyast profile.
 #### SUSE Linux Enterprise 15
 
 - [SLES-15](#sles-15)
-- [SLES-15-SP1 BETA :warning:](#sles-15-sp1)
+- [SLES-15-SP1](#sles-15-sp1)
 
 ### Important Notes
 
@@ -769,10 +769,17 @@ name/version/arch values which can be used in the AutoYaST profile.
 
 ## SLES-15-SP1
 
-:warning: Currently in BETA phase :warning: 
-
 ```xml
 <addons config:type="list">
+  <addon>
+    <!-- SUSE CaaS Platform (BETA) -->
+    <!-- Depends on: Containers Module -->
+    <name>caasp</name>
+    <version>4.0</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
   <addon>
     <!-- SUSE Enterprise Storage -->
     <!-- Depends on: Server Applications Module -->
