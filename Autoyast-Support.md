@@ -56,17 +56,19 @@
          tag and hardcode the required registration server URL) -->
     <slp_discovery config:type="boolean">false</slp_discovery>
 
-    <!-- optionally register an extension or module -->
+    <!-- optionally register an extension or module,
+         in SLE15+ it is recommended to at least register the Basesystem Module
+         to have access to the updates for the base system (the Linux kernel,
+         the system libraries and services) -->
     <addons config:type="list">
       <addon>
         <!-- this is an internal product name (product identification),
              see "zypper products" output or the "Available SCC Extensions"
              wiki page -->
-        <name>sle-sdk</name>
-        <version>12</version>
+        <name>sle-module-basesystem</name>
+        <version>15.1</version>
         <arch>x86_64</arch>
-        <release_type>nil</release_type>
-        <!-- a reg code is not needed for SDK -->
+        <!-- a reg code is not needed for the Basesystem module -->
         <reg_code/>
       </addon>
     </addons>
