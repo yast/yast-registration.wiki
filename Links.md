@@ -1,4 +1,3 @@
 - [SUSEConnect](https://github.com/SUSE/connect/) library - used as the registration backend
 - [SCC API documentation](https://scc.suse.com/connect/v4/documentation)
 - :lock: [LTSS migration hints](https://wiki.suse.net/index.php?title=Maintenance/SLE12_SP3_Migration#LTSS_migration_procedure)
-- :lock: [Testing registration codes](https://wiki.suse.net/index.php?title=YAST/reg_codes)
