@@ -16,6 +16,7 @@ in your Autoyast profile.
 
 - [SLES-15](#sles-15)
 - [SLES-15-SP1](#sles-15-sp1)
+- [SLES-15-SP2](#sles-15-sp2)
 
 ### Important Notes
 
@@ -908,6 +909,160 @@ name/version/arch values which can be used in the AutoYaST profile.
     <!-- Depends on: Server Applications Module -->
     <name>sle-module-web-scripting</name>
     <version>15.1</version>
+    <arch>x86_64</arch>
+  </addon>
+</addons>
+```
+
+## SLES-15-SP2
+
+```xml
+<addons config:type="list">
+  <addon>
+    <!-- SUSE CaaS Platform -->
+    <!-- Depends on: Containers Module -->
+    <name>caasp</name>
+    <version>4.5</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
+  <addon>
+    <!-- SUSE Enterprise Storage -->
+    <!-- Depends on: Server Applications Module -->
+    <name>ses</name>
+    <version>7</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise High Availability Extension -->
+    <!-- Depends on: Server Applications Module -->
+    <name>sle-ha</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Live Patching -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-live-patching</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
+  <addon>
+    <!-- SUSE Linux Enterprise Workstation Extension -->
+    <!-- Depends on: Desktop Applications Module -->
+    <name>sle-we</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+    <reg_code>REG_CODE_REQUIRED</reg_code>
+  </addon>
+
+  <addon>
+    <!-- SUSE Package Hub -->
+    <!-- Depends on: Basesystem Module -->
+    <name>PackageHub</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Basesystem Module -->
+    <name>sle-module-basesystem</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Containers Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-containers</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Desktop Applications Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-desktop-applications</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Development Tools Module -->
+    <!-- Depends on: Desktop Applications Module -->
+    <name>sle-module-development-tools</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Legacy Module -->
+    <!-- Depends on: Server Applications Module -->
+    <name>sle-module-legacy</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- NVIDIA Compute Module -->
+    <!-- Depends on: Development Tools Module -->
+    <name>sle-module-NVIDIA-compute</name>
+    <version>15</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Public Cloud Module -->
+    <!-- Depends on: Server Applications Module -->
+    <name>sle-module-public-cloud</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Python 2 Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-python2</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- SUSE Cloud Application Platform Tools Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-cap-tools</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Server Applications Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-server-applications</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Transactional Server Module -->
+    <!-- Depends on: Basesystem Module -->
+    <name>sle-module-transactional-server</name>
+    <version>15.2</version>
+    <arch>x86_64</arch>
+  </addon>
+
+  <addon>
+    <!-- Web and Scripting Module -->
+    <!-- Depends on: Server Applications Module -->
+    <name>sle-module-web-scripting</name>
+    <version>15.2</version>
     <arch>x86_64</arch>
   </addon>
 </addons>
