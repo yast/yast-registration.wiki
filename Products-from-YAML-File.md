@@ -5,6 +5,8 @@ it is possible to read the product to register from an YAML file.
 
 This allows to register a different product than is installed.
 
+*Note: This requires `yast2-registration` >= 4.4.23 or >= 4.5.6.*
+
 ## YAML Specification
 
 ### Location
