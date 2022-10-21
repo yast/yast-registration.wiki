@@ -20,6 +20,7 @@ Index
 - [Loading Registration Code From /etc/install.inf](Loading-Registration-Codes-From-the--etc-install.inf)
 - [OpenSSL Certificates](OpenSSL-Certificates)
 - [Testing Registration Codes](Testing-Registration-Codes)
+- [Registering Products from an YAML File](Products-from-YAML-File)
 
 ## Documentation
 
