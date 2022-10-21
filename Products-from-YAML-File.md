@@ -55,4 +55,6 @@ The YAML is expected to contain an array of products (hashes), each product defi
 ## Links
 
 - JIRA feature: https://jira.suse.com/browse/PED-1380
-- Implementation PR: https://github.com/yast/yast-registration/pull/581
+- Implementation PR:
+  [yast-registration#581](https://github.com/yast/yast-registration/pull/581),
+  [yast-firstboot#140](https://github.com/yast/yast-firstboot/pull/140)
