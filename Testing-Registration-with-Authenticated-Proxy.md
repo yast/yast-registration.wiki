@@ -2,7 +2,7 @@
 
 If you do not have a proxy server with authentication here is a quick step by step setup:
 
-- Install `squid` package (`zypper install squid`)
+- Install `squid` package (`zypper install squid apache2-utils`)
 - Create a password database for proxy (`htpasswd2 -c /etc/squid/squid.pass user1`, enter the password for user `user1`). You can use LDAP, PAM, or other backend if needed, see the squid documentation.
 - Create a minimal `/etc/squid/squid.conf` file :
 
